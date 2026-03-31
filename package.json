@@ -1,0 +1,16 @@
+{
+  "name": "customer-hasher",
+  "version": "1.0.0",
+  "description": "Tool untuk hash CustomerID dari file Excel sales",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "inquirer": "^9.3.7",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1"
+  }
+}
